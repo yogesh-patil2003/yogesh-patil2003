@@ -12,13 +12,14 @@
           <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=600&size=20&duration=2500&pause=1000&color=38BDF8&center=false&vCenter=true&width=540&height=35&lines=Data+Analyst+%26+BI+Developer;SQL+%E2%80%A2+Power+BI+%E2%80%A2+DAX+%E2%80%A2+Python+%E2%80%A2+Tableau;4.94M%2B+Row+Analytics+%26+Star-Schema+BI;Open+to+Full-Time+Data+%26+AI+Roles" alt="Typing SVG" />
         </a>
         <br/>
-        <span>📍 <b>Pune, India</b> • 💼 <b>Data Analyst Intern @ AI Variant (Apr – Oct 2026)</b> • 🥇 <b>NASSCOM Gold Certified (83%)</b> • 💻 <b>B.E. Computer Engineering</b></span>
+        <span>📍 <b>Pune, India</b> • 💼 <b>Data Analyst Intern @ AI Variant (Feb – Nov 2026)</b> • 🥇 <b>NASSCOM Gold Certified (83%)</b> • 💻 <b>B.E. Computer Engineering</b></span>
       </td>
     </tr>
   </table>
 
   <br/>
 
+  <a href="https://yogesh-patil.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Live_Portfolio-yogesh--patil.vercel.app-E5A93C?style=for-the-badge&logo=vercel&logoColor=black" alt="Live Portfolio" /></a>
   <a href="mailto:officialyogeshpatil0@gmail.com"><img src="https://img.shields.io/badge/Status-Open_To_Work-10B981?style=for-the-badge&logo=target&logoColor=white" alt="Open To Work" /></a>
   <a href="https://www.linkedin.com/in/yogeshpatil2003/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Yogesh_Patil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/yogesh-patil2003"><img src="https://img.shields.io/badge/GitHub-yogesh--patil2003-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
@@ -41,7 +42,7 @@
 
 Computer Engineering graduate (**B.E. Computer Engineering, SPPU, Jul 2026**) and **Data Analyst & BI Developer** with hands-on experience across **MySQL**, **Power BI (DAX, Power Query)**, **Tableau**, **Advanced Excel**, and **Python (Pandas, NumPy, Scikit-learn, Plotly)**.
 
-Backed by corporate & industry training—including a 6-month **Data Analyst Internship at AI Variant (Apr – Oct 2026)**, **Data Management Executive experience at Jowali Foods Pvt. Ltd. (Sep 2024 – Nov 2025)**, **Microsoft Elevate & AICTE Emerging Technologies (Power BI & Azure)**, and a **MeitY / NASSCOM FutureSkills Prime Gold Certification (83%, NSQF Level 5)**—I build clean, auditable analytical systems from raw ingestion to executive insight. Actively seeking full-time **Data Analyst**, **BI Developer**, or **AI/Data Associate** roles.
+Backed by corporate & industry training—including a 9-month **Data Analyst Internship at AI Variant (Feb – Nov 2026)**, **16 months of Data Management Executive experience at Jowali Foods Pvt. Ltd. (Jul 2024 – Oct 2025)**, **Microsoft Elevate & AICTE Emerging Technologies (Power BI & Azure)**, and a **MeitY / NASSCOM FutureSkills Prime Gold Certification (83%, NSQF Level 5)**—I build clean, auditable analytical systems from raw ingestion to executive insight. Explore my interactive work on my **[Live Portfolio](https://yogesh-patil.vercel.app/)**. Actively seeking full-time **Data Analyst**, **BI Developer**, or **AI/Data Associate** roles.
 
 ---
 
@@ -317,8 +318,8 @@ graph LR
       <h4>🎓 Education &amp; Internships</h4>
       <ul>
         <li><b>B.E. Computer Engineering</b> — SRTTC Pune, SPPU (Nov 2022 – Jul 2026 · CGPA <code>7.62</code>, First Class)</li>
-        <li><b>Data Analyst Intern</b> — AI Variant (Apr – Oct 2026)</li>
-        <li><b>Data Management Executive</b> — Jowali Foods Pvt. Ltd., Pune (Sep 2024 – Nov 2025)</li>
+        <li><b>Data Analyst Intern</b> — AI Variant (Feb – Nov 2026 · 9 Mos)</li>
+        <li><b>Data Management Executive</b> — Jowali Foods Pvt. Ltd., Pune (Jul 2024 – Oct 2025 · 16 Mos)</li>
         <li><b>Emerging Technologies Intern (Power BI &amp; Azure)</b> — Microsoft Elevate &amp; AICTE (Feb – Mar 2026)</li>
         <li><b>Foundations of AI Intern</b> — Microsoft, Edunet Foundation &amp; AICTE (Apr – May 2025)</li>
       </ul>
@@ -349,6 +350,7 @@ graph LR
 
 ### 📬 Connect & Collaborate
 
+- 🌐 **Live Portfolio:** [yogesh-patil.vercel.app](https://yogesh-patil.vercel.app/)
 - 💼 **LinkedIn:** [linkedin.com/in/yogeshpatil2003](https://www.linkedin.com/in/yogeshpatil2003/)
 - 📧 **Email:** [officialyogeshpatil0@gmail.com](mailto:officialyogeshpatil0@gmail.com)
 - 📍 **Location:** Pune, Maharashtra, India *(Open to Full-Time, Remote & Relocation)*
